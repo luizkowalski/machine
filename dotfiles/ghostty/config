@@ -31,8 +31,8 @@ mouse-hide-while-typing = true
 theme = light:TokyoNight Day,dark:TokyoNight Night
 
 window-decoration = auto
-window-width = 145
-window-height = 45
+window-width = 159
+window-height = 34
 window-theme = auto
 
 working-directory = ~/Projects
