@@ -29,6 +29,14 @@
         "-y",
         "@allpepper/memory-bank-mcp@latest"
       ]
+    },
+    "atuin": {
+      "type": "local",
+      "command": [
+        "/Users/luizeduardo.kowalski/.atuin/bin/atuin",
+        "mcp"
+      ],
+      "enabled": true
     }
   },
   "plugin": [

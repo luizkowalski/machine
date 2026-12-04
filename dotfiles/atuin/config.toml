@@ -1,2 +1,11 @@
 style = "full"
 enter_accept = false
+search_mode = "daemon-fuzzy"
+bind_up_arrow = false
+
+[daemon]
+enabled = true
+autostart = true
+
+[threads]
+enabled = true
