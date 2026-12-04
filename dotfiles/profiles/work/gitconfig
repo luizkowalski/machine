@@ -4,4 +4,4 @@
 [user]
 	signingkey = 5DFD0458E64B11E4DF8677B90A546AC688CA0A18
 [commit]
-	gpgsign = true
+	#gpgsign = true

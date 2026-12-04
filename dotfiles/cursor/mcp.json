@@ -26,6 +26,16 @@
       "args": [
         "@browsermcp/mcp@latest"
       ]
+    },
+    "mcp-adaptor": {
+      "command": "/Users/luizeduardo.kowalski/.mcp-adaptor/bin/mcp-adaptor",
+      "args": [],
+      "transport": "stdio",
+      "env": {
+        "MCP_ADAPTOR_ENV": "prod",
+        "MCP_IDE_CLIENT": "cursor",
+        "GW_PROFILE": "default"
+      }
     }
   }
 }

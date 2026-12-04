@@ -12,12 +12,9 @@ and finish its installer before continuing:
 xcode-select --install
 ```
 
-Install [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh), standalone
-[mise](https://mise.jdx.dev/installing-mise.html), then
-[Homebrew](https://docs.brew.sh/Installation):
+Install standalone [mise](https://mise.jdx.dev/installing-mise.html), then [Homebrew](https://docs.brew.sh/Installation):
 
 ```sh
-git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh
 curl https://mise.run | sh
 export PATH="$HOME/.local/bin:$PATH"
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
