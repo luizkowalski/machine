@@ -26,28 +26,12 @@ require("lazy").setup({
 }, lazy_config)
 
 -- load theme
-local base46_defaults = vim.g.base46_cache .. "defaults"
-local base46_statusline = vim.g.base46_cache .. "statusline"
-if vim.uv.fs_stat(base46_defaults) then
-  dofile(base46_defaults)
-end
-if vim.uv.fs_stat(base46_statusline) then
-  dofile(base46_statusline)
-end
+dofile(vim.g.base46_cache .. "defaults")
+dofile(vim.g.base46_cache .. "statusline")
 
 require("options")
-require("nvchad.autocmds")
+require("autocmds")
 
 vim.schedule(function()
   require("mappings")
 end)
-
-vim.api.nvim_create_autocmd("VimEnter", {
-  callback = function()
-    vim.cmd("NvimTreeFocus")
-    if vim.fn.argc() > 0 then
-      vim.cmd("wincmd p")
-    end
-  end,
-  desc = "Open nvim-tree, keeping focus on the opened file",
-})

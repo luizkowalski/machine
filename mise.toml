@@ -2,6 +2,12 @@
 "anomalyco/tap" = "https://github.com/anomalyco/homebrew-tap.git"
 "cesarferreira/tap" = "https://github.com/cesarferreira/homebrew-tap.git"
 
+[bootstrap.packages]
+"brew:hadolint" = "latest"
+"brew:stylua" = "latest"
+"brew:typos-lsp" = "latest"
+"brew:yamlfmt" = "latest"
+
 [bootstrap.user]
 login_shell = "/bin/zsh"
 

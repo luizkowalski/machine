@@ -1,55 +1,27 @@
-local plugins = {
+return {
   {
     "echasnovski/mini.trailspace",
-    version = false,
-    config = function()
-      require("mini.trailspace").setup()
-    end,
-  },
-  -- {
-  --   import = "nvchad.blink.lazyspec",
-  -- },
-  {
-    "bluz71/vim-moonfly-colors",
-    name = "moonfly",
-    lazy = false,
-    priority = 1000,
-  },
-  {
-    "nvim-mini/mini.pairs",
-    lazy = false,
-    version = "*",
+    event = "User FilePost",
+    opts = {},
   },
   {
     "sindrets/diffview.nvim",
-    lazy = false,
+    cmd = { "DiffviewOpen", "DiffviewFileHistory" },
   },
   {
     "petertriho/nvim-scrollbar",
     lazy = false,
-    config = function()
-      require("scrollbar").setup()
-    end,
+    opts = {},
   },
   {
     "weizheheng/ror.nvim",
-    lazy = false,
-    config = function()
-      require("ror").setup()
-    end,
+    ft = { "ruby", "eruby" },
+    opts = {},
   },
   {
     "VonHeikemen/fine-cmdline.nvim",
-    lazy = false,
-    dependencies = {
-      { "MunifTanjim/nui.nvim" },
-    },
-  },
-  {
-    "nvim-tree/nvim-tree.lua",
-    opts = {
-      -- view = { adaptive_size = true },
-    },
+    cmd = "FineCmdline",
+    dependencies = { "MunifTanjim/nui.nvim" },
   },
   {
     "nvim-treesitter/nvim-treesitter",
@@ -66,24 +38,24 @@ local plugins = {
         "json",
         "latex",
         "lua",
+        "luadoc",
         "markdown",
+        "printf",
         "ruby",
         "sql",
         "terraform",
         "toml",
         "typescript",
         "vim",
+        "vimdoc",
         "yaml",
       },
     },
-    lazy = true,
   },
   {
     "kdheepak/lazygit.nvim",
-    dependencies = {
-      "nvim-lua/plenary.nvim",
-    },
-    lazy = false,
+    cmd = "LazyGit",
+    dependencies = { "nvim-lua/plenary.nvim" },
   },
   {
     "github/copilot.vim",
@@ -98,18 +70,17 @@ local plugins = {
   },
   {
     "stevearc/conform.nvim",
-    event = { "BufWritePre" },
-    cmd = { "ConformInfo" },
+    event = "BufWritePre",
+    cmd = "ConformInfo",
     opts = {
       formatters_by_ft = {
-        lua = { "stylua" },
         yaml = { "yamlfmt" },
         javascript = { "standardjs" },
         javascriptreact = { "standardjs" },
       },
       format_on_save = {
         timeout_ms = 500,
-        lsp_fallback = true,
+        lsp_format = "fallback",
       },
     },
   },
@@ -124,6 +95,7 @@ local plugins = {
         javascriptreact = { "standardjs" },
       }
       vim.api.nvim_create_autocmd({ "BufEnter", "BufWritePost", "InsertLeave" }, {
+        group = vim.api.nvim_create_augroup("Lint", { clear = true }),
         callback = function()
           lint.try_lint()
         end,
@@ -134,20 +106,14 @@ local plugins = {
     "lewis6991/gitsigns.nvim",
     opts = {
       current_line_blame = true,
-      current_line_blame_opts = {
-        virt_text = true,
-        virt_text_pos = "eol", -- 'eol' | 'overlay' | 'right_align'
-        delay = 150,
-        ignore_whitespace = false,
-      },
+      current_line_blame_opts = { delay = 150 },
       current_line_blame_formatter = "<author>, <author_time:%d-%b-%Y> - <summary>",
     },
   },
   {
-    "mason-org/mason.nvim",
-  },
-  {
     "mason-org/mason-lspconfig.nvim",
+    dependencies = { "mason-org/mason.nvim" },
+    lazy = false,
     opts = {
       ensure_installed = {
         "bashls",
@@ -157,72 +123,45 @@ local plugins = {
         "html",
         "jsonls",
         "lua_ls",
-        "ruby_lsp",
         "taplo",
         "terraformls",
         "texlab",
-        "typos_lsp",
         "yamlls",
-      },
-    },
-  },
-  {
-    "WhoIsSethDaniel/mason-tool-installer.nvim",
-    dependencies = { "mason-org/mason.nvim" },
-    lazy = false,
-    opts = {
-      ensure_installed = {
-        "hadolint",
-        "stylua",
-        "yamlfmt",
       },
     },
   },
   {
     "neovim/nvim-lspconfig",
     config = function()
-      require("custom.configs.lspconfig")
+      require("configs.lspconfig")
     end,
+  },
+  {
+    "lukas-reineke/indent-blankline.nvim",
     opts = {
-      servers = {
-        ruby_lsp = {
-          mason = false,
-          cmd = { vim.fn.expand("~/.local/share/mise/shims/ruby-lsp") },
-        },
-      },
+      scope = { enabled = false },
     },
   },
   {
     "echasnovski/mini.indentscope",
-    version = false,
-    lazy = false,
-    config = function()
-      require("mini.indentscope").setup({
-        draw = {
-          delay = 50,
-        },
-      })
-    end,
+    event = "User FilePost",
+    opts = {
+      draw = { delay = 50 },
+    },
   },
   {
     "echasnovski/mini.cursorword",
-    version = false,
-    lazy = false,
-    config = function()
-      require("mini.cursorword").setup()
-    end,
+    event = "User FilePost",
+    opts = {},
   },
   {
     "rgroli/other.nvim",
-    lazy = false,
-    config = function()
-      require("other-nvim").setup({
-        mappings = {
-          "rails",
-        },
-        rememberBuffers = false,
-      })
-    end,
+    cmd = { "Other", "OtherSplit", "OtherVSplit", "OtherTabNew" },
+    main = "other-nvim",
+    opts = {
+      mappings = { "rails" },
+      rememberBuffers = false,
+    },
   },
   {
     "nvim-telescope/telescope.nvim",
@@ -235,10 +174,6 @@ local plugins = {
   {
     "numToStr/Comment.nvim",
     lazy = false,
-    config = function()
-      require("Comment").setup()
-    end,
+    opts = {},
   },
 }
-
-return plugins
