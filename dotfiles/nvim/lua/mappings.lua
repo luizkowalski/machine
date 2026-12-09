@@ -38,6 +38,8 @@ map("n", ":", "<cmd>FineCmdline<CR>", { desc = "CmdLine" })
 map("n", "q", function()
   require("nvchad.tabufline").close_buffer()
 end, { desc = "Close current buffer" })
+map({ "n", "v" }, "<C-.>", vim.lsp.buf.code_action, { desc = "Code action" })
+map("n", "<C-S-o>", "<cmd>Telescope lsp_document_symbols<CR>", { desc = "Go to symbol" })
 
 -- Visual mode mappings
 map("v", "<A-Up>", ":m '<-2<CR>gv=gv", { desc = "Move block up" })
