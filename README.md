@@ -31,6 +31,20 @@ mise -E home bootstrap
 
 Use `home` or `work` consistently in the commands below.
 
+### Global agent skills
+
+Bootstrap links `~/.agents/.skill-lock.json` to `agents/skill-lock.json`.
+Commit and push changes to that file after adding or removing global skills.
+
+On a fresh machine, bootstrap restores the lockfile. To download the skills,
+review and run the commands printed below. They install the current versions
+from each source. Plain `npx skills install` reads a separate project lockfile.
+
+```sh
+jq -r '.skills | to_entries | group_by(.value.source)[] |
+  ["npx", "skills", "add", .[0].value.source, "-g", "-y", "--skill", .[].key] | @sh' agents/skill-lock.json
+```
+
 ## Day-to-day use
 
 Inspect the current machine without changing it:

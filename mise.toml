@@ -36,6 +36,7 @@ login_shell = "/bin/zsh"
 "~/.gitignore.global" = "dotfiles/git/ignore"
 "~/.yamlfmt" = "dotfiles/yaml/yamlfmt"
 "~/.zshrc" = "dotfiles/zsh/zshrc"
+"~/.agents/.skill-lock.json" = { source = "agents/skill-lock.json", mode = "symlink" }
 "~/.claude/CLAUDE.md" = { source = "agents/agents.md", mode = "symlink" }
 "~/.codex/AGENTS.md" = { source = "agents/agents.md", mode = "symlink" }
 "~/.cursor/AGENTS.md" = { source = "agents/agents.md", mode = "symlink" }
