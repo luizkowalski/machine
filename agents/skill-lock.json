@@ -98,14 +98,14 @@
       "updatedAt": "2026-12-04T14:20:22.448Z"
     },
     "ask-emil": {
-      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "installedAt": "2026-12-05T17:15:48.220Z",
-      "skillFolderHash": "9c296e275fa3e737727b218fe58bae7fe35eff62",
+      "skillFolderHash": "224607f8abc3c5e44c844e71fa2f36112895ec65",
       "skillPath": "skills/ask-emil/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-15T00:41:09.072Z"
+      "updatedAt": "2026-12-17T16:17:11.818Z"
     },
     "better-accessibility": {
       "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
@@ -365,13 +365,14 @@
       "updatedAt": "2026-05-30T21:59:31.284Z"
     },
     "find-skills": {
+      "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
       "installedAt": "2026-02-01T21:00:33.730Z",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillFolderHash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-07-11T19:11:14.496Z"
+      "updatedAt": "2026-12-15T22:21:46.401Z"
     },
     "finishing-a-development-branch": {
       "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
@@ -465,14 +466,14 @@
       "updatedAt": "2026-10-04T11:47:20.348Z"
     },
     "impeccable": {
-      "commit": "31e4a1377910aad082ea04a4a638c79195bba67a",
+      "commit": "04ece43ee66a3f8af5c7d4ddb409767d827ccbfe",
       "installedAt": "2026-05-29T16:00:08.214Z",
-      "skillFolderHash": "c245a6074e9487be0b672a7590c62a27d3e132b8",
+      "skillFolderHash": "7ca1e37cae01e88e2eb298743607d8a04b41b223",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github",
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
-      "updatedAt": "2026-12-10T23:13:19.816Z"
+      "updatedAt": "2026-12-15T22:21:47.318Z"
     },
     "interface-review": {
       "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
@@ -732,14 +733,14 @@
       "updatedAt": "2026-12-11T09:02:18.836Z"
     },
     "security-audit": {
-      "commit": "15939b9ecd55c2dcf402c1fb053d370ac94da467",
+      "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
       "installedAt": "2026-10-22T11:08:41.391Z",
-      "skillFolderHash": "2ab4c0e64182a0691c6c26ec58deb5ee2572000c",
+      "skillFolderHash": "bf3bd9717224b862e74f370be9d34b163c6e3d67",
       "skillPath": "skills/security-audit/SKILL.md",
       "source": "cloudflare/security-audit-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cloudflare/security-audit-skill.git",
-      "updatedAt": "2026-12-15T00:41:10.076Z"
+      "updatedAt": "2026-12-17T16:18:04.832Z"
     },
     "security-review": {
       "installedAt": "2026-05-30T21:59:31.289Z",
