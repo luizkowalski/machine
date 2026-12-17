@@ -1,5 +1,3 @@
-adjust-cell-height = 1
-
 auto-update-channel = tip
 auto-update = download
 
@@ -8,32 +6,45 @@ clipboard-paste-protection = true
 middle-click-action = clipboard-paste
 
 cursor-style = bar
-cursor-style-blink = true
+cursor-style-blink = false
+adjust-cursor-thickness = 1
 
 copy-on-select = clipboard
 
 #font-family = Ioskeley Mono Term Light
 font-family = GoogleSansCode NFM Light
 font-style = Light
-adjust-cell-width = -1
 font-size = 15
+font-thicken = false
+adjust-cell-height = 3%
 
 scrollback-limit-bytes = 500000000
 
-macos-titlebar-style = transparent
+macos-titlebar-style = tabs
 macos-option-as-alt = true
 
-background-opacity = 0.98
-background-blur = true
+macos-icon = custom-style
+macos-icon-frame = chrome
+macos-icon-ghost-color = #7dcfff
+macos-icon-screen-color = #7aa2f7,#bb9af7
+
+background-opacity = 0.92
+background-blur = macos-glass-regular
 
 mouse-hide-while-typing = true
 
 theme = light:TokyoNight Day,dark:TokyoNight Night
 
+unfocused-split-opacity = 0.88
+
 window-decoration = auto
 window-width = 159
 window-height = 34
 window-theme = auto
+window-padding-x = 8
+window-padding-y = 2
+window-padding-balance = true
+window-padding-color = extend
 
 working-directory = ~/Projects
 keybind = shift+enter=text:\n
