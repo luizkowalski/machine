@@ -28,7 +28,7 @@ macos-icon-frame = chrome
 macos-icon-ghost-color = #7dcfff
 macos-icon-screen-color = #7aa2f7,#bb9af7
 
-background-opacity = 0.92
+background-opacity = 0.98
 background-blur = macos-glass-regular
 
 mouse-hide-while-typing = true

@@ -282,13 +282,14 @@
       "updatedAt": "2026-05-30T21:59:31.282Z"
     },
     "design-taste-frontend": {
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
       "installedAt": "2026-05-24T19:18:20.173Z",
-      "skillFolderHash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
+      "skillFolderHash": "de5b177299737cfe1239e655fc0f38251b01bd3e",
       "skillPath": "skills/taste-skill/SKILL.md",
       "source": "Leonxlnx/taste-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
-      "updatedAt": "2026-11-07T17:15:04.517Z"
+      "updatedAt": "2026-12-18T02:00:52.702Z"
     },
     "dhh-ruby-style": {
       "installedAt": "2026-02-11T23:31:44.887Z",
@@ -594,13 +595,14 @@
       "updatedAt": "2026-10-24T17:09:06.773Z"
     },
     "make-interfaces-feel-better": {
+      "commit": "2a1d3affe5ba207b68e084feef52b3254e9f7485",
       "installedAt": "2026-06-21T18:54:11.352Z",
-      "skillFolderHash": "e880ad90e8a0a8384f5cfae2cdd6a854e2de5d89",
+      "skillFolderHash": "64378261b9856ab1dc970917cdfdc020a3088a56",
       "skillPath": "skills/make-interfaces-feel-better/SKILL.md",
       "source": "jakubkrehel/make-interfaces-feel-better",
       "sourceType": "github",
       "sourceUrl": "https://github.com/jakubkrehel/make-interfaces-feel-better.git",
-      "updatedAt": "2026-07-24T12:54:39.128Z"
+      "updatedAt": "2026-12-18T02:00:52.710Z"
     },
     "memory-safety-patterns": {
       "installedAt": "2026-02-27T11:40:02.075Z",
