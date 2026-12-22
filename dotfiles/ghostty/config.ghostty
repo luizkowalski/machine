@@ -38,8 +38,8 @@ theme = light:TokyoNight Day,dark:TokyoNight Night
 unfocused-split-opacity = 0.88
 
 window-decoration = auto
-window-width = 159
-window-height = 34
+window-width = 146
+window-height = 33
 window-theme = auto
 window-padding-x = 8
 window-padding-y = 2
