@@ -113,6 +113,16 @@ function dev() {
   fi
 }
 
+function ci() {
+  if [ -e "bin/stubs/ci" ]; then
+    bin/stubs/ci "$@"
+  elif [ -e "bin/ci" ]; then
+    bin/ci "$@"
+  else
+    command ci "$@"
+  fi
+}
+
 function devx() {
     npx @devcontainers/cli@latest "$@"
   }
