@@ -33,6 +33,16 @@
       "sourceUrl": "https://github.com/pproenca/dot-skills.git",
       "updatedAt": "2026-12-25T02:48:10.513Z"
     },
+    "a-philosophy-of-software-design-skills": {
+      "commit": "39ddc4b655faeb82c5feccc65780a95c7e9d5d74",
+      "installedAt": "2026-12-28T22:58:22.425Z",
+      "skillFolderHash": "39ddc4b655faeb82c5feccc65780a95c7e9d5d74",
+      "skillPath": "SKILL.md",
+      "source": "markduan/a-philosophy-of-software-design-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/markduan/a-philosophy-of-software-design-skills.git",
+      "updatedAt": "2026-12-28T22:58:22.425Z"
+    },
     "adhd": {
       "installedAt": "2026-07-31T21:46:30.735Z",
       "skillFolderHash": "20295ca5b738965bcae4385db387faf2bfb8fc1e",
@@ -560,14 +570,14 @@
       "updatedAt": "2026-10-04T11:47:20.348Z"
     },
     "impeccable": {
-      "commit": "baf94cc174f06237455ae511b7c0fff5ee38390f",
+      "commit": "5b8a57f563a217cdae9328ffe7adaae972be7b5c",
       "installedAt": "2026-05-29T16:00:08.214Z",
-      "skillFolderHash": "171fcb5b5820d64f5a49209d53bd1d24d062788d",
+      "skillFolderHash": "fe1b22891578774781b095d8efe097dd0562662f",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github",
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
-      "updatedAt": "2026-12-25T18:28:17.612Z"
+      "updatedAt": "2026-12-28T18:01:45.233Z"
     },
     "improve-animations": {
       "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
