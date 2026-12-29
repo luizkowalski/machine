@@ -367,12 +367,13 @@
     "design-taste-frontend": {
       "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
       "installedAt": "2026-05-24T19:18:20.173Z",
+      "pluginName": "taste-skill",
       "skillFolderHash": "de5b177299737cfe1239e655fc0f38251b01bd3e",
       "skillPath": "skills/taste-skill/SKILL.md",
       "source": "Leonxlnx/taste-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
-      "updatedAt": "2026-12-18T02:00:52.702Z"
+      "updatedAt": "2026-12-29T12:52:05.375Z"
     },
     "dhh-ruby-style": {
       "installedAt": "2026-02-11T23:31:44.887Z",
@@ -480,12 +481,13 @@
     },
     "frontend-design": {
       "installedAt": "2026-02-01T22:05:22.190Z",
+      "pluginName": "example-skills",
       "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
       "skillPath": "skills/frontend-design/SKILL.md",
       "source": "anthropics/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/anthropics/skills.git",
-      "updatedAt": "2026-09-03T16:43:29.473Z"
+      "updatedAt": "2026-12-29T12:52:06.206Z"
     },
     "gestures": {
       "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
@@ -822,6 +824,17 @@
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
       "updatedAt": "2026-12-27T17:33:57.863Z"
     },
+    "prune-tests": {
+      "commit": "d5b68dace378219890d821adb3685538e2c69b04",
+      "installedAt": "2026-12-29T14:48:28.875Z",
+      "pluginName": "prune-tests",
+      "skillFolderHash": "ce146c99c6d45423256d855fc17a5ec48126862a",
+      "skillPath": "skills/prune-tests/SKILL.md",
+      "source": "caldoai/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/caldoai/skills.git",
+      "updatedAt": "2026-12-29T14:48:28.875Z"
+    },
     "rails-dev": {
       "commit": "cf93c57cac89d6fc3e4194686000411567f5caf3",
       "installedAt": "2026-12-25T02:48:10.513Z",
@@ -1032,12 +1045,13 @@
     },
     "swiftui-pro": {
       "installedAt": "2026-10-13T21:38:25.681Z",
+      "pluginName": "swiftui-pro",
       "skillFolderHash": "1a9d5b3dfc4051b6d9ce252d58e32f1ec39b12f5",
       "skillPath": "swiftui-pro/SKILL.md",
       "source": "twostraws/swiftui-agent-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/twostraws/swiftui-agent-skill.git",
-      "updatedAt": "2026-11-01T15:20:41.509Z"
+      "updatedAt": "2026-12-29T12:52:07.718Z"
     },
     "systematic-debugging": {
       "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
@@ -1089,12 +1103,13 @@
     },
     "theme-factory": {
       "installedAt": "2026-02-11T15:55:48.637Z",
+      "pluginName": "example-skills",
       "skillFolderHash": "e05534d132fb1b21f9917840874758e30f0a9b1a",
       "skillPath": "skills/theme-factory/SKILL.md",
       "source": "anthropics/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/anthropics/skills.git",
-      "updatedAt": "2026-04-21T18:16:54.289Z"
+      "updatedAt": "2026-12-29T12:52:06.231Z"
     },
     "transitions-dev": {
       "commit": "60eea7cbc49059b0a436a70a9832d3d8e48076ff",
@@ -1135,6 +1150,7 @@
       "updatedAt": "2026-12-24T14:54:03.542Z"
     },
     "untangle-codebase": {
+      "commit": "d5b68dace378219890d821adb3685538e2c69b04",
       "installedAt": "2026-11-06T23:44:52.238Z",
       "pluginName": "untangle-codebase",
       "skillFolderHash": "bf2f9fc0f8dcd62103862d30260007dfecd7ea35",
@@ -1142,7 +1158,7 @@
       "source": "caldoai/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/caldoai/skills.git",
-      "updatedAt": "2026-11-06T23:44:52.238Z"
+      "updatedAt": "2026-12-29T14:48:28.875Z"
     },
     "upgrade-stripe": {
       "installedAt": "2026-04-17T18:15:03.971Z",
@@ -1203,12 +1219,13 @@
     },
     "web-artifacts-builder": {
       "installedAt": "2026-02-01T22:05:22.219Z",
+      "pluginName": "example-skills",
       "skillFolderHash": "821b94f16c123d5f12e4e72eda9f7a162e2698f6",
       "skillPath": "skills/web-artifacts-builder/SKILL.md",
       "source": "anthropics/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/anthropics/skills.git",
-      "updatedAt": "2026-04-21T18:16:51.054Z"
+      "updatedAt": "2026-12-29T12:52:06.232Z"
     },
     "write-swift": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
