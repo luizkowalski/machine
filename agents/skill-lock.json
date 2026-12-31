@@ -751,13 +751,14 @@
       "updatedAt": "2026-12-27T17:33:57.860Z"
     },
     "oklch-skill": {
+      "commit": "c0f85d421dfa5a3bf39193590a05df8bfb4f49ea",
       "installedAt": "2026-06-21T19:11:05.972Z",
-      "skillFolderHash": "9831d14b4bf20f3267370470cc0912ca47798143",
+      "skillFolderHash": "3a0dc79e9a06c33767e4974bd3b55056f561039c",
       "skillPath": "skills/oklch-skill/SKILL.md",
       "source": "jakubkrehel/oklch-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/jakubkrehel/oklch-skill.git",
-      "updatedAt": "2026-06-21T19:11:05.972Z"
+      "updatedAt": "2026-12-29T22:53:34.501Z"
     },
     "pick-ui-library": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
