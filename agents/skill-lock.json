@@ -81,14 +81,14 @@
       "updatedAt": "2026-08-12T17:08:41.067Z"
     },
     "android-dev": {
-      "commit": "6f6997045ee17f2f4c03ce4888c8f8426e45423b",
+      "commit": "9c9e6c6f71b93eefaba62c8357ffaca23d83c720",
       "installedAt": "2026-06-18T22:48:51.289Z",
-      "skillFolderHash": "34651b4b7ffde7ee5464c50fa4e3bf8157e41a97",
+      "skillFolderHash": "31e92c9514a47bbfd36501d0afac7f5a46f4b5c1",
       "skillPath": "skills/android-dev/SKILL.md",
       "source": "sickn33/antigravity-awesome-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/sickn33/antigravity-awesome-skills.git",
-      "updatedAt": "2026-12-21T10:48:16.213Z"
+      "updatedAt": "2027-01-01T12:20:26.650Z"
     },
     "animate-expo": {
       "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
@@ -131,14 +131,14 @@
       "updatedAt": "2026-12-04T14:20:22.448Z"
     },
     "ask-emil": {
-      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "commit": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
       "installedAt": "2026-12-24T14:54:03.542Z",
-      "skillFolderHash": "1603733c55d403fd22e7a4b59100da6ed85ce182",
+      "skillFolderHash": "00b80f4785915169602940bcbfca1681d1dde9a0",
       "skillPath": "skills/ask-emil/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-27T17:33:54.292Z"
+      "updatedAt": "2027-01-01T12:20:26.679Z"
     },
     "ask-sonner": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
