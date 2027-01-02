@@ -10,7 +10,7 @@ echo "📦 Fetching dependencies..."
 go mod tidy
 
 echo "🛠️  Compiling..."
-go build -o bulb bulb.go
+go build -o bulb .
 
 if [ -f "bulb" ]; then
   echo "✅ Build successful! Run with ./bulb"
