@@ -7,9 +7,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/charmbracelet/bubbles/spinner"
-	tea "github.com/charmbracelet/bubbletea"
-	"github.com/charmbracelet/lipgloss"
+	"charm.land/bubbles/v2/spinner"
+	tea "charm.land/bubbletea/v2"
+	"charm.land/lipgloss/v2"
 )
 
 const (
@@ -210,7 +210,7 @@ func (m BulbModel) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 	var cmd tea.Cmd
 
 	switch msg := msg.(type) {
-	case tea.KeyMsg:
+	case tea.KeyPressMsg:
 		if msg.String() == "q" || msg.String() == "ctrl+c" {
 			return m, tea.Quit
 		}
@@ -260,13 +260,13 @@ func (m BulbModel) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 	return m, cmd
 }
 
-func (m BulbModel) View() string {
+func (m BulbModel) View() tea.View {
 	title := titleStyle.Render("💡 Smart Bulb Controller 💡")
 
 	var statusText string
 
 	if m.errorMsg != "" {
-		return fmt.Sprintf("%s\n\n%s\n\n", title, errorStyle.Render(m.errorMsg))
+		return tea.NewView(fmt.Sprintf("%s\n\n%s\n\n", title, errorStyle.Render(m.errorMsg)))
 	}
 
 	if m.fetchingState {
@@ -304,10 +304,10 @@ func (m BulbModel) View() string {
 			newStateStyle.Render(m.newStateText))
 	}
 
-	return fmt.Sprintf("%s\n\n%s\n",
+	return tea.NewView(fmt.Sprintf("%s\n\n%s\n",
 		title,
 		statusStyle.Render(statusText),
-	)
+	))
 }
 
 func main() {
